@@ -4,9 +4,9 @@
   --bg: #ffffff;
   --radius: 12px;
 }
-
+ 
 h1 { color: var(--main); }
-
+ 
 button {
   background: var(--main);
   color: #fff;
@@ -14,11 +14,10 @@ button {
   padding: 10px 20px;
   border-radius: var(--radius);
 }
-
+ 
 .card {
   background: var(--bg);
   color: var(--text);
   border-radius: var(--radius);
   padding: 20px;
-  border: 1px solid #e5e7eb;
 }
