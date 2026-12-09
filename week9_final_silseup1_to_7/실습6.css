@@ -1,0 +1,16 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.box {
+  padding: 20px;
+  background: #f3e8ff;
+  border-radius: 8px;
+  text-align: center;
+}
